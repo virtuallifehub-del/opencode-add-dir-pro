@@ -1,0 +1,36 @@
+{
+  "name": "opencode-add-dir-pro",
+  "version": "1.0.0",
+  "description": "On-demand /add-dir for OpenCode — lazy file access without flooding your context window. Browse, read, write, find, and grep external directories.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "command",
+    "scripts"
+  ],
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --format esm --target node",
+    "dev": "bun run --watch src/index.ts",
+    "prepublishOnly": "bun run build",
+    "postinstall": "node scripts/install.js || true"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "add-dir",
+    "multi-directory",
+    "workspace",
+    "claude-code",
+    "ai-coding"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "latest",
+    "typescript": "^5.0.0"
+  }
+}
